@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c82py3y71tua7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_c8v0a"]
+radius = 6.0
+
+[sub_resource type="Gradient" id="Gradient_sh265"]
+offsets = PackedFloat32Array(0, 0.23493975, 0.5060241, 0.77710843, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0.8392157, 0.45490196, 1, 1, 0.8392157, 0.45490196, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_c8v0a"]
+gradient = SubResource("Gradient_sh265")
+width = 14
+height = 14
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="Player" type="CharacterBody2D" unique_id=2132913180]
+motion_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1824403475]
+shape = SubResource("CircleShape2D_c8v0a")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1652189159]
+texture_filter = 1
+texture = SubResource("GradientTexture2D_c8v0a")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=108587200]

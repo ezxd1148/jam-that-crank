@@ -1,44 +1,57 @@
 extends CharacterBody2D
 
-## Speed in pixels per second
-@export_range(0, 1000) var speed := 60
-@export_range(0, 1000) var run_speed := 70
-@export var dodge_speed := 100
-@export_range(0, 500) var dodge_duration := 50
-@export_range(0, 30) var dodge_cooldown := 5
+enum State { MOVE, DODGE } ## Basically just an enumeration for MOVE and DODGE to make it cleaner code
 
-var invincible := false
-var can_dodge := true
-var is_dodging := false
+@export_group("Movement")
+@export_range(0, 1000, 1, "suffix:px/s") var walk_speed := 60.0
+@export_range(0, 1000, 1, "suffix:px/s") var run_speed := 70.0
+
+@export_group("Dodge")
+@export_range(0, 1000, 1, "suffix:px/s") var dodge_speed := 200.0
+@export_range(0.0, 2.0, 0.01,  "suffix:px/s") var dodge_duration := 0.2
+@export_range(0.0, 10.0, 0.05, "suffix:px/s") var dodge_cooldown := 0.5
+
+var state := State.MOVE
 var last_direction := Vector2.DOWN
 
+var _dodge_direction := Vector2.ZERO
+var _dodge_time_left := 0.0
+var _cooldown_left := 0.0
+
+var invincible: bool:
+	get: return state == State.DODGE
+
 func _physics_process(delta: float) -> void:
-	var input_dir := Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
+	_cooldown_left = maxf(_cooldown_left - delta, 0.0)
 	
+	var input_dir := Input.get_vector("move_left", "move_right", "move_up", "move_down")
 	if input_dir != Vector2.ZERO:
 		last_direction = input_dir
-		
-	if Input.is_action_just_pressed("dodge") and can_dodge:
-		player_dodge(input_dir)
 	
-	if not is_dodging:
-		velocity = input_dir * speed
-
+	match state:
+		State.MOVE:
+			_process_move(input_dir)
+		State.DODGE:
+			_process_dodge(delta)
+	
 	move_and_slide()
 
-func player_dodge(current_input: Vector2) -> void:
-	can_dodge = false
-	is_dodging = true
-	invincible = true
-	
-	var dodge_dir := current_input if current_input != Vector2.ZERO else last_direction
-	velocity = dodge_dir * dodge_speed
-	
-	await get_tree().create_timer(dodge_duration).timeout
-	
-	is_dodging = false
-	invincible = false
-	
-	await get_tree().create_timer(dodge_cooldown).timeout
-	can_dodge = true
-		
+func  _process_move(input_dir: Vector2) -> void:
+	if Input.is_action_just_pressed("dodge") and _cooldown_left == 0.0:
+		_start_dodge(input_dir)
+		return
+
+	var speed := run_speed if Input.is_action_pressed("sprint") else walk_speed
+	velocity = input_dir * speed
+
+func _start_dodge(input_dir: Vector2) -> void:
+	state = State.DODGE
+	_dodge_time_left = dodge_duration
+	_dodge_direction = (input_dir if input_dir != Vector2.ZERO else last_direction).normalized()
+
+func _process_dodge(delta: float) -> void:
+	velocity = _dodge_direction * dodge_speed
+	_dodge_time_left -= delta
+	if _dodge_time_left <= 0.0:
+		state = State.MOVE
+		_cooldown_left = dodge_cooldown

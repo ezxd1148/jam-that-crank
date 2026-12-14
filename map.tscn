@@ -9,4 +9,3 @@ tile_set = ExtResource("1_c7s6e")
 
 [node name="Player" parent="." unique_id=2132913180 instance=ExtResource("2_wijl4")]
 position = Vector2(570, 339)
-run_speed = 100

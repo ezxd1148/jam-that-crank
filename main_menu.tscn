@@ -1,0 +1,188 @@
+[gd_scene format=3 uid="uid://do3oq3ysmcvy6"]
+
+[ext_resource type="Script" uid="uid://djpsxkm1pu2f1" path="res://main_menu.gd" id="1_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://3uuciairklwf" path="res://Assets/jam_that_sprite.png" id="2_jix8l"]
+[ext_resource type="Texture2D" uid="uid://dm8a43y0yh1ml" path="res://Assets/Humble Gift - Paper UI System v1.1/Sprites/Book Desk/1.png" id="3_glbon"]
+[ext_resource type="Texture2D" uid="uid://dowt7mwgl2rry" path="res://Assets/RADL_Book_red.png" id="4_jix8l"]
+[ext_resource type="Texture2D" uid="uid://now6x5yeefqf" path="res://Assets/vignette/Indie_Game_Feel_Psychological_Vignette_Overlays/1024/vignette_psych_subtle.png" id="5_glbon"]
+[ext_resource type="Script" uid="uid://bv5fel05neyp1" path="res://book.gd" id="6_8qtwp"]
+[ext_resource type="Script" uid="uid://bctr7q56jmcen" path="res://control.gd" id="6_qe12f"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dy7ct"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(760, 0, 190, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0o4t1"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(950, 0, 190, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0k4wn"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(1140, 0, 190, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j5v2v"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(570, 0, 190, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_glbon"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(0, 0, 190, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nlkkf"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(190, 0, 190, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qe12f"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(380, 0, 190, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qtwp"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(570, 0, 190, 160)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_35afv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dy7ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0o4t1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0k4wn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j5v2v")
+}],
+"loop": 0,
+"name": &"Next",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_glbon")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nlkkf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qe12f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qtwp")
+}],
+"loop": 0,
+"name": &"Open",
+"speed": 5.0
+}]
+
+[node name="Main Menu" type="Node2D" unique_id=151995433]
+script = ExtResource("1_fu7sn")
+
+[node name="Button Manager" type="Control" parent="." unique_id=794547445]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Start" type="Button" parent="Button Manager" unique_id=1341613334]
+layout_mode = 0
+offset_left = 615.0
+offset_top = 179.0
+offset_right = 878.0
+offset_bottom = 253.0
+text = "Start
+"
+
+[node name="Options" type="Button" parent="Button Manager" unique_id=144512060]
+layout_mode = 0
+offset_left = 615.0
+offset_top = 271.0
+offset_right = 879.0
+offset_bottom = 350.0
+text = "Options
+"
+
+[node name="Quit" type="Button" parent="Button Manager" unique_id=829837897]
+layout_mode = 0
+offset_left = 613.0
+offset_top = 366.0
+offset_right = 881.0
+offset_bottom = 443.0
+text = "Quit"
+
+[node name="Title" type="Sprite2D" parent="." unique_id=1847783725]
+texture_filter = 1
+position = Vector2(411, 302)
+scale = Vector2(2, 2)
+texture = ExtResource("2_jix8l")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=4869923]
+z_index = -2
+texture_filter = 1
+position = Vector2(576, 324)
+scale = Vector2(1.2890625, 1.1142857)
+texture = ExtResource("3_glbon")
+
+[node name="Book" type="AnimatedSprite2D" parent="." unique_id=1430736726]
+z_index = -1
+texture_filter = 1
+position = Vector2(596, 304)
+scale = Vector2(4.672, 4)
+sprite_frames = SubResource("SpriteFrames_35afv")
+animation = &"Next"
+frame = 3
+frame_progress = 1.0
+script = ExtResource("6_8qtwp")
+metadata/_edit_lock_ = true
+
+[node name="Control" type="Control" parent="." unique_id=122757324]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("6_qe12f")
+
+[node name="Vignette" type="Sprite2D" parent="Control" unique_id=366819546]
+modulate = Color(1, 1, 1, 0.078431375)
+texture_filter = 1
+position = Vector2(576, 324)
+scale = Vector2(1.2, 0.7)
+texture = ExtResource("5_glbon")
+
+[node name="Layer2" type="Sprite2D" parent="Control" unique_id=1673553724]
+modulate = Color(1, 1, 1, 0.15686275)
+z_index = 1
+texture_filter = 1
+position = Vector2(576, 324)
+scale = Vector2(1.4064001, 0.84000003)
+texture = ExtResource("5_glbon")
+
+[node name="Layer3" type="Sprite2D" parent="Control" unique_id=637753485]
+modulate = Color(1, 1, 1, 0.23529412)
+z_index = 1
+texture_filter = 1
+position = Vector2(576, 324)
+scale = Vector2(1.6, 0.9)
+texture = ExtResource("5_glbon")
+
+[node name="Layer4" type="Sprite2D" parent="Control" unique_id=2008808998]
+modulate = Color(1, 1, 1, 0.3137255)
+z_index = 1
+texture_filter = 1
+position = Vector2(576, 324)
+scale = Vector2(1.7, 0.95)
+texture = ExtResource("5_glbon")
+
+[node name="Layer5" type="Sprite2D" parent="Control" unique_id=1578576056]
+modulate = Color(1, 1, 1, 0.3137255)
+z_index = 1
+texture_filter = 1
+position = Vector2(576, 324)
+scale = Vector2(1.75, 1)
+texture = ExtResource("5_glbon")
+
+[connection signal="pressed" from="Button Manager/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Button Manager/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="Button Manager/Quit" to="." method="_on_quit_pressed"]

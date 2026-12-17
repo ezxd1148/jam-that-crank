@@ -11,6 +11,8 @@ enum State { MOVE, DODGE } ## Basically just an enumeration for MOVE and DODGE t
 @export_range(0.0, 2.0, 0.01,  "suffix:px/s") var dodge_duration := 0.2
 @export_range(0.0, 10.0, 0.05, "suffix:px/s") var dodge_cooldown := 0.5
 
+@onready var sprite_animation: AnimatedSprite2D = $AnimatedSprite2D
+
 var state := State.MOVE
 var last_direction := Vector2.DOWN
 
@@ -35,6 +37,7 @@ func _physics_process(delta: float) -> void:
 			_process_dodge(delta)
 	
 	move_and_slide()
+	_update_animation()
 
 func  _process_move(input_dir: Vector2) -> void:
 	if Input.is_action_just_pressed("dodge") and _cooldown_left == 0.0:
@@ -55,3 +58,33 @@ func _process_dodge(delta: float) -> void:
 	if _dodge_time_left <= 0.0:
 		state = State.MOVE
 		_cooldown_left = dodge_cooldown
+
+func _update_animation() -> void:
+	var direction = last_direction
+	var state = "idle_"
+	##idle
+	if velocity != Vector2.ZERO:
+		state = "walking_"
+		direction = velocity.normalized()
+	
+	if abs(direction.x) > abs(direction.y):
+		sprite_animation.flip_h = direction.x < 0
+		sprite_animation.play(state + "right")
+	elif direction.y < 0:
+		sprite_animation.play(state + "up")
+	else:
+		sprite_animation.play(state + "down")
+	
+	##down
+	##if Input.is_action_pressed("move_down"):
+		#$AnimatedSprite2D.play("idle_down")
+	##up
+	##if Input.is_action_pressed("move_up"):
+		#$AnimatedSprite2D.play("idle_up")
+	##right
+	##if Input.is_action_pressed("move_right"):
+		#$AnimatedSprite2D.play("idle_right")
+	##left
+	##if Input.is_action_pressed("move_left"):
+		#$AnimatedSprite2D.play("idle_right")
+	##moving

@@ -1,0 +1,255 @@
+{ "frames": [
+   {
+    "filename": "Plain Paper UI 0.aseprite",
+    "frame": { "x": 5056, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 1.aseprite",
+    "frame": { "x": 5056, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 2.aseprite",
+    "frame": { "x": 7584, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 3.aseprite",
+    "frame": { "x": 10112, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 4.aseprite",
+    "frame": { "x": 12640, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 5.aseprite",
+    "frame": { "x": 15168, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 6.aseprite",
+    "frame": { "x": 17696, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 7.aseprite",
+    "frame": { "x": 20224, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 8.aseprite",
+    "frame": { "x": 22752, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 9.aseprite",
+    "frame": { "x": 25280, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 10.aseprite",
+    "frame": { "x": 27808, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 11.aseprite",
+    "frame": { "x": 0, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 12.aseprite",
+    "frame": { "x": 2528, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 13.aseprite",
+    "frame": { "x": 2528, "y": 7072, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 14.aseprite",
+    "frame": { "x": 7584, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 15.aseprite",
+    "frame": { "x": 10112, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 16.aseprite",
+    "frame": { "x": 12640, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 17.aseprite",
+    "frame": { "x": 15168, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 18.aseprite",
+    "frame": { "x": 17696, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 19.aseprite",
+    "frame": { "x": 20224, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 20.aseprite",
+    "frame": { "x": 22752, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 21.aseprite",
+    "frame": { "x": 25280, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 22.aseprite",
+    "frame": { "x": 27808, "y": 10608, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 23.aseprite",
+    "frame": { "x": 0, "y": 14144, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 24.aseprite",
+    "frame": { "x": 2528, "y": 14144, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 25.aseprite",
+    "frame": { "x": 2528, "y": 3536, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 26.aseprite",
+    "frame": { "x": 2528, "y": 0, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "Plain Paper UI 27.aseprite",
+    "frame": { "x": 5056, "y": 0, "w": 2528, "h": 3536 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2528, "h": 3536 },
+    "sourceSize": { "w": 2528, "h": 3536 },
+    "duration": 65
+   },
+   {
+    "filename": "
